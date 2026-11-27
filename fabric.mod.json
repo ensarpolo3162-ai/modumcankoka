@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "itemscaler",
+  "version": "${version}",
+  "name": "Item Scaler",
+  "description": "Eldeki itemlerin genişliğini, yüksekliğini ve uzunluğunu ayarla; crosshair ve vuruş rengini değiştir. Menü: K",
+  "authors": ["ItemScaler"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.itemscaler.ItemScalerClient"]
+  },
+  "mixins": ["itemscaler.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
